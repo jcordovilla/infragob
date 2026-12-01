@@ -11,6 +11,15 @@ I write about infrastructure governance, public-private partnerships and transpa
 
 <dl class="article-list">
 
+  <dt><span class="post-date">1 dic. 2026</span> <a href="{{ site.baseurl }}/aplazar-el-mantenimiento-es-endeudarse/">Aplazar el mantenimiento de las infraestructuras es endeudarse</a> <span class="lang-tag lang-es">Español</span> <a href="https://www.linkedin.com/pulse/aplazar-el-mantenimiento-de-las-infraestructuras-es-jose-cordovilla-1th1f/" class="external badge" target="_blank" rel="noopener">LinkedIn</a></dt>
+  <dd>Conservar en buen estado lo que ya tenemos ha de ir por defecto antes que la obra nueva. Llevar el dato hasta la decisión es responsabilidad nuestra. Intervención en la quinta cumbre bilateral ICE-CICCP.</dd>
+
+  <dt><span class="post-date">3 sept. 2026</span> <a href="{{ site.baseurl }}/como-van-a-aprender-el-oficio/">¿Cómo van a aprender el oficio los nuevos ingenieros?</a> <span class="lang-tag lang-es">Español</span> <a href="https://www.linkedin.com/pulse/c%C3%B3mo-van-aprender-el-oficio-los-nuevos-ingenieros-jose-cordovilla-vkize/" class="external badge" target="_blank" rel="noopener">LinkedIn</a></dt>
+  <dd>Los ingenieros en la era de la IA, parte 2. La productividad de hoy puede estar consumiendo el capital humano de mañana.</dd>
+
+  <dt><span class="post-date">22 julio 2026</span> <a href="{{ site.baseurl }}/que-venderemos-los-ingenieros/">¿Qué venderemos los ingenieros dentro de diez años?</a> <span class="lang-tag lang-es">Español</span> <a href="https://www.linkedin.com/pulse/qu%C3%A9-venderemos-los-ingenieros-dentro-de-diez-a%C3%B1os-jose-cordovilla-s2s6e/" class="external badge" target="_blank" rel="noopener">LinkedIn</a></dt>
+  <dd>Los ingenieros en la era de la IA, parte 1. La producción técnica se abarata y la responsabilidad profesional se revaloriza: el valor se desplaza de producir el trabajo a garantizarlo.</dd>
+
   <dt><span class="post-date">13 julio 2026</span> <a href="{{ site.baseurl }}/curso-ia-generativa-profesionales/">El curso que me habría ahorrado un año de prueba y error</a> <span class="lang-tag lang-es">Español</span> <a href="https://jcordovilla.github.io/curso-ia-generativa-profesionales/" class="external badge" target="_blank" rel="noopener">Curso</a></dt>
   <dd>He publicado un curso gratuito y en abierto sobre IA generativa para profesionales: siete módulos, desde entender los modelos hasta construir tu propio sistema. Sin necesidad de programar, y con los atascos contados, no solo los aciertos.</dd>
 
