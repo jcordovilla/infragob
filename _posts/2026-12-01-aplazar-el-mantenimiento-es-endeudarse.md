@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/aplazar-el-mantenimiento-es-endeudarse.png
 title: "Aplazar el mantenimiento de las infraestructuras es endeudarse"
 date: 2026-12-01
 slug: aplazar-el-mantenimiento-es-endeudarse

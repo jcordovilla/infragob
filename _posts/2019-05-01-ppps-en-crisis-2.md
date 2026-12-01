@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/ppps-en-crisis-2.png
 title: "PPPs en Crisis (2). Historia"
 date: 2019-05-01
 slug: ppps-en-crisis-2

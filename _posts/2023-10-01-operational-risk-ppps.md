@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/operational-risk-ppps.png
+lang: en
 title: "Operational Risk in PPPs"
 date: 2023-10-01
 slug: operational-risk-ppps

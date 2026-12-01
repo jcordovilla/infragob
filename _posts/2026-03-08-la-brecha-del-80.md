@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/la-brecha-del-80.png
 title: "La brecha del 80%: la paradoja de la IA en ingeniería"
 date: 2026-03-08
 slug: la-brecha-del-80

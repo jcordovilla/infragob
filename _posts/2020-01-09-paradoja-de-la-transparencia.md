@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/paradoja-de-la-transparencia.png
 title: "La paradoja de la transparencia"
 date: 2020-01-09
 slug: paradoja-de-la-transparencia

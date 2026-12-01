@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/ppps-en-crisis-5.png
 title: "PPPs en Crisis (5). Eficiencia"
 date: 2019-05-02
 slug: ppps-en-crisis-5

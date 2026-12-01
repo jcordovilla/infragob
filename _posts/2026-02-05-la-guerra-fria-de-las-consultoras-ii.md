@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/la-guerra-fria-de-las-consultoras-ii.png
 title: "La Guerra Fría de las Consultoras (II)"
 date: 2026-02-05
 slug: la-guerra-fria-de-las-consultoras-ii

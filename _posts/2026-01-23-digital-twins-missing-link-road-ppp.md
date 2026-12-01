@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/digital-twins-missing-link-road-ppp.png
+lang: en
 title: "Digital Twins: The Missing Link in Road PPP Risk Management"
 date: 2026-01-23
 slug: digital-twins-missing-link-road-ppp

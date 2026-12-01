@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/the-consultants-cold-war.png
+lang: en
 title: "The Consultants' Cold War"
 date: 2024-05-07
 slug: the-consultants-cold-war

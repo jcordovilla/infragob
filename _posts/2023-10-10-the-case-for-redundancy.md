@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/the-case-for-redundancy.png
+lang: en
 title: "The case for redundancy in infrastructure"
 date: 2023-10-10
 slug: the-case-for-redundancy

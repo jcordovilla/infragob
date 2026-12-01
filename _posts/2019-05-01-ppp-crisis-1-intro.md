@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/ppp-crisis-1-intro.png
+lang: en
 title: "The PPP Crisis. Part One: Intro"
 date: 2019-05-01
 slug: ppp-crisis-1-intro

@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/ppps-en-crisis-6.png
 title: "PPPs en Crisis (6). Valor a largo plazo"
 date: 2019-05-02
 slug: ppps-en-crisis-6

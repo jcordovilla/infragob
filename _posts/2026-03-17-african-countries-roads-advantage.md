@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/african-countries-roads-advantage.png
+lang: en
 title: "African countries have an advantage for the future of their roads. They should use it"
 date: 2026-03-17
 slug: african-countries-roads-advantage

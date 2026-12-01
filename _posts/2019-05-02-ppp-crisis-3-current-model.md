@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/ppp-crisis-3-current-model.png
+lang: en
 title: "The PPP Crisis. Part Three: The Current Model"
 date: 2019-05-02
 slug: ppp-crisis-3-current-model

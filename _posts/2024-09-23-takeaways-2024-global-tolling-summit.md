@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/takeaways-2024-global-tolling-summit.png
+lang: en
 title: "Takeaways from the 2024 Global Tolling Summit"
 date: 2024-09-23
 slug: takeaways-2024-global-tolling-summit

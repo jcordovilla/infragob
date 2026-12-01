@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/el-plan-es-que-no-hay-plan.png
 title: "El plan es...que no hay Plan"
 date: 2019-07-10
 slug: el-plan-es-que-no-hay-plan

@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/ia-infraestructuras-realidad-ficcion.png
 title: "Inteligencia Artificial en infraestructuras: Realidad y ficción"
 date: 2025-11-27
 slug: ia-infraestructuras-realidad-ficcion

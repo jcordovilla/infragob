@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/el-futuro-de-las-pymes.png
 title: "El futuro de las pymes en ingeniería y construcción"
 date: 2026-03-03
 slug: el-futuro-de-las-pymes

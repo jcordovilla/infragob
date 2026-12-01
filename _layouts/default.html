@@ -1,26 +1,28 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="{{ page.lang | default: site.lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta name="color-scheme" content="light">
+  <title>{% if page.title and page.title != "Inicio" %}{{ page.title }}, por José Cordovilla{% else %}José Cordovilla, Infraestructuras y Gobernanza{% endif %}</title>
   <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | truncate: 160 }}">
   <meta name="author" content="{{ site.author }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ site.baseurl }}/favicon-32.png">
+  <link rel="apple-touch-icon" href="{{ site.baseurl }}/apple-touch-icon.png">
   <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/style.css">
   {% seo %}
 </head>
-<body>
-  <header>
-    <div class="site-header">
-      <a href="{{ site.baseurl }}/" class="site-title">Infraestructuras y Gobernanza</a>
-      <p class="site-subtitle-en">Infrastructure &amp; Governance</p>
-      <p class="site-subtitle">Jos&eacute; Cordovilla</p>
+<body{% if page.home %} class="home"{% endif %}>
+  <header class="site-header">
+    <div class="masthead">
+      <a href="{{ site.baseurl }}/" class="site-name">José Cordovilla</a>
       <nav>
-        <a href="{{ site.baseurl }}/">Inicio</a>
-        <span class="sep">|</span>
-        <a href="{{ site.baseurl }}/sobre-mi/">Sobre m&iacute; / About</a>
+        <a href="{{ site.baseurl }}/">Artículos</a>
+        <a href="{{ site.baseurl }}/sobre-mi/">Sobre mí <span lang="en">/ About</span></a>
+        <a href="https://www.linkedin.com/in/josecordovilla/" target="_blank" rel="noopener">LinkedIn</a>
       </nav>
     </div>
+    <p class="site-title">Infraestructuras y Gobernanza</p>
   </header>
 
   <main>
@@ -28,7 +30,8 @@
   </main>
 
   <footer>
-    <p class="copyleft">Copyleft Jos&eacute; Cordovilla. Si copias o distribuyes informaci&oacute;n que aparece en este blog, con o sin modificaciones, debes atribuir al autor e igualmente traspasar la libertad para copiarlo y modificarlo.<br>If you copy or distribute information from this blog, with or without modifications, you must attribute the author and equally pass on the freedom to copy and modify it.<br>Licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
+    <p>José Cordovilla. Textos con licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a>: puedes copiarlos y adaptarlos citando al autor. <span lang="en">Free to share and adapt with attribution.</span></p>
   </footer>
+  <script src="{{ site.baseurl }}/assets/js/site.js" defer></script>
 </body>
 </html>

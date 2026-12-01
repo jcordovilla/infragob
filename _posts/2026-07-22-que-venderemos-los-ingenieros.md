@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/que-venderemos-los-ingenieros.png
 title: "¿Qué venderemos los ingenieros dentro de diez años?"
 date: 2026-07-22
 slug: que-venderemos-los-ingenieros

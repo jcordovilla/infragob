@@ -8,3 +8,8 @@ permalink: /:slug/
 markdown: kramdown
 plugins:
   - jekyll-seo-tag
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/og/default.png

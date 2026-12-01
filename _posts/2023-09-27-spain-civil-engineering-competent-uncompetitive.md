@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/spain-civil-engineering-competent-uncompetitive.png
+lang: en
 title: "Spain's civil engineering sector: Competent but uncompetitive"
 date: 2023-09-27
 slug: spain-civil-engineering-competent-uncompetitive

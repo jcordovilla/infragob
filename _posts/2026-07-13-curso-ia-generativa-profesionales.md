@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/curso-ia-generativa-profesionales.png
 title: "El curso que me habría ahorrado un año de prueba y error"
 date: 2026-07-13
 slug: curso-ia-generativa-profesionales

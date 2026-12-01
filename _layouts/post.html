@@ -11,13 +11,15 @@ layout: default
   {% assign mins = words | divided_by: 200 %}
   {% if mins < 1 %}{% assign mins = 1 %}{% endif %}
   <time datetime="{{ page.date | date: '%Y-%m-%d' }}">
-    {{ page.date | date: "%-d" }} de {{ months[m] }} de {{ page.date | date: "%Y" }} · {{ mins }} min
+    {{ page.date | date: "%-d" }} de {{ months[m] }} de {{ page.date | date: "%Y" }}, {{ mins }} min de lectura
   </time>
   {% if page.linkedin_url %}
   <p class="also-on"><a href="{{ page.linkedin_url }}" target="_blank" rel="noopener">Leer en LinkedIn / Read on LinkedIn</a></p>
   {% endif %}
 
+  <div class="post-body">
   {{ content }}
+  </div>
 
   <nav class="post-nav">
     {% if page.series %}

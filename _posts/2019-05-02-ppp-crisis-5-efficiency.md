@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/ppp-crisis-5-efficiency.png
+lang: en
 title: "The PPP Crisis. Part Five: Efficiency"
 date: 2019-05-02
 slug: ppp-crisis-5-efficiency

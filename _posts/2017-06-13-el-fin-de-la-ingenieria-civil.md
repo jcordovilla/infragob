@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/el-fin-de-la-ingenieria-civil.png
 title: "¿El fin de la ingeniería civil?"
 date: 2017-06-13
 slug: el-fin-de-la-ingenieria-civil

@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/fiscal-illusions-ppps.png
+lang: en
 title: "Fiscal illusions in Public-Private Partnerships"
 date: 2023-10-06
 slug: fiscal-illusions-ppps

@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/el-dilema-de-la-reversion.png
 title: "El dilema de la reversión"
 date: 2026-04-03
 slug: el-dilema-de-la-reversion

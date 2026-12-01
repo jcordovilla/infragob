@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/ppps-en-crisis-4.png
 title: "PPPs en Crisis (4). Financiación"
 date: 2019-05-02
 slug: ppps-en-crisis-4

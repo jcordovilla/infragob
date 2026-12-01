@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/financiar-vs-costear.png
 title: "Financiar vs Costear"
 date: 2019-09-11
 slug: financiar-vs-costear

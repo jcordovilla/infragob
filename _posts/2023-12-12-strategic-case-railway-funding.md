@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/strategic-case-railway-funding.png
+lang: en
 title: "The Strategic Case for Railway Infrastructure Funding"
 date: 2023-12-12
 slug: strategic-case-railway-funding

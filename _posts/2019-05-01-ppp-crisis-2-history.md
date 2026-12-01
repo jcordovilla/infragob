@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/ppp-crisis-2-history.png
+lang: en
 title: "The PPP Crisis. Part Two: History"
 date: 2019-05-01
 slug: ppp-crisis-2-history

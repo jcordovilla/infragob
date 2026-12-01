@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/como-van-a-aprender-el-oficio.png
 title: "¿Cómo van a aprender el oficio los nuevos ingenieros?"
 date: 2026-09-03
 slug: como-van-a-aprender-el-oficio

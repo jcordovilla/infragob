@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/ppp-crisis-7-evolution.png
+lang: en
 title: "The PPP Crisis. Final Chapter: Evolution"
 date: 2019-05-02
 slug: ppp-crisis-7-evolution

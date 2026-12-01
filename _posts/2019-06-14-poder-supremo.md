@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/poder-supremo.png
 title: "El poder del Supremo"
 date: 2019-06-14
 slug: poder-supremo

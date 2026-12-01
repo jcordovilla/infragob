@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/la-odisea-de-entender-los-pge.png
 title: "La odisea de entender los PGE"
 date: 2021-01-27
 slug: la-odisea-de-entender-los-pge

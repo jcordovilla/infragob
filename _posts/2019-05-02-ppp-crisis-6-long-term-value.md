@@ -1,5 +1,7 @@
 ---
 layout: post
+image: /assets/og/ppp-crisis-6-long-term-value.png
+lang: en
 title: "The PPP Crisis. Part Six: Long-term Value Creation"
 date: 2019-05-02
 slug: ppp-crisis-6-long-term-value

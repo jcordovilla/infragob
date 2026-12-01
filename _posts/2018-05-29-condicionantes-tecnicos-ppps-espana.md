@@ -1,5 +1,6 @@
 ---
 layout: post
+image: /assets/og/condicionantes-tecnicos-ppps-espana.png
 title: "Condicionantes técnicos, viabilidad y bancabilidad de los PPPs de carreteras en España"
 date: 2018-05-29
 slug: condicionantes-tecnicos-ppps-espana
