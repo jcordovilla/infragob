@@ -7,6 +7,7 @@ date: 2024-05-07
 slug: the-consultants-cold-war
 linkedin_url: "https://www.linkedin.com/pulse/consultants-cold-war-jose-cordovilla-m0uwf"
 excerpt: "Major engineering consultancies are in a silent acquisition race. Who is buying whom and why."
+topics: [sector]
 ---
 
 My job as director of advisory services at [TYPSA](https://www.linkedin.com/company/typsa/) \-a firm largely specialised in design and construction management of big projects- often involves competing with accounting and consulting firms such as the "big four" (EY, Deloitte, PwC, KPMG) or the "MBB" (McKinsey, Bain, Boston Consulting Group). At a very basic, almost reptilian-brain level, clients would often label me as an **engineer**, even though I have worked in the role of consultant most my professional life. On the other hand, clients would call people from those other companies **consultants**, a term that carries a plethora of connotations, both positive and negative.

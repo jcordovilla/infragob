@@ -13,3 +13,5 @@ defaults:
       path: ""
     values:
       image: /assets/og/default.png
+exclude:
+  - tools

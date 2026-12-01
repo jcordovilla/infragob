@@ -7,6 +7,7 @@ date: 2023-10-10
 slug: the-case-for-redundancy
 linkedin_url: "https://www.linkedin.com/pulse/case-redundancy-infrastructure-jose-cordovilla"
 excerpt: "Redundancy, often seen as waste, is actually an essential component of infrastructure system resilience."
+topics: [gestion]
 ---
 
 > Raising funds for large-scale infrastructure investments is quite a task. Even if the socioeconomic cost-benefit analysis confirms the advantage of a particular investment, even with the social and environmental safeguards fully vetted and the benefit of public opinion for it, there is still the long struggle of securing the big amount, in competition with a myriad other public projects, goods and services to meet the growing demand of the population.

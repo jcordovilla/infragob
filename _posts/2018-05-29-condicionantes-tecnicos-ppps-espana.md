@@ -6,6 +6,7 @@ date: 2018-05-29
 slug: condicionantes-tecnicos-ppps-espana
 linkedin_url: "https://www.linkedin.com/pulse/condicionantes-t%C3%A9cnicos-viabilidad-y-bancabilidad-de-los-cordovilla"
 excerpt: "Análisis de los factores técnicos que determinan la viabilidad y la financiabilidad de los proyectos PPP de carreteras en España."
+topics: [ppp]
 ---
 
 > This IPFA event organised and hosted by Solvere Infraestructuras intended to create a space for debate and exchange of relevant ideas for public-private partnerships in Spanish roads, with special attention to the Radiales and the new Road Investment Plan (PIC) of the Ministry of Fomento (Public Works).

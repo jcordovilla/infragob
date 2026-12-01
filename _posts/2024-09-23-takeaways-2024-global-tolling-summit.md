@@ -7,6 +7,7 @@ date: 2024-09-23
 slug: takeaways-2024-global-tolling-summit
 linkedin_url: "https://www.linkedin.com/pulse/takeaways-from-2024-global-tolling-summit-jose-cordovilla-evbsf"
 excerpt: "Reflections from the global tolling congress in Vienna: road pricing, technology, and who should pay for roads."
+topics: [gestion]
 ---
 
 On September 16th and 17th I had the opportunity to attend the 2024 Global Summit of the International Toll Road Association ([IBTTA](https://www.linkedin.com/article/edit/7243651397307518977/#)) in Sevilla. As a first-time attendee, I am very glad with my decision to attend and definitely plan to do so next year. I recommend this annual gathering (the host country changes each year) to anyone involved in the policy-making, planning, financing or operation of high-capacity roads. My congratulations to the organisers, sponsors and hosts. [Pat Jones](https://www.linkedin.com/article/edit/7243651397307518977/#), [Bill M. Halkias, PE, F.ASCE, F.ITE](https://www.linkedin.com/article/edit/7243651397307518977/#) and the IBTTA team did a fantastic job.

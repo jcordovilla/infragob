@@ -6,6 +6,8 @@ date: 2026-04-03
 slug: el-dilema-de-la-reversion
 linkedin_url: "https://www.linkedin.com/pulse/el-dilema-de-la-reversi%C3%B3n-jose-cordovilla-qknve/"
 excerpt: "Cuando una concesión entra en su fase final, la Administración se enfrenta a una decisión que revela su filosofía de gestión: ¿Revertir, rescatar o re-concesionar? Lamentablemente, esta decisión acaba siendo fundamentalmente política, no técnica."
+topics: [politica, ppp]
+summary: "Cuando una concesión entra en su fase final, la Administración se enfrenta a una decisión que revela su filosofía de gestión. En 2026, más de 1.000 km de autopistas españolas vuelven a gestión pública sin análisis objetivo alguno."
 ---
 
 ![¿Decisiones salomónicas para concesiones de infraestructuras?]({{ site.baseurl }}/assets/img/reversion-portada-dilema-bw.png)

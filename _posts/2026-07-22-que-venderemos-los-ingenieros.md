@@ -8,6 +8,8 @@ linkedin_url: "https://www.linkedin.com/pulse/qu%C3%A9-venderemos-los-ingenieros
 series: ingenieros-era-ia
 series_part: 1
 excerpt: "Un cliente que contrata a un ingeniero compra conocimiento y una garantía. La inteligencia artificial está transformando los dos, y en direcciones opuestas."
+topics: [profesion]
+summary: "Los ingenieros en la era de la IA, parte 1. La producción técnica se abarata y la responsabilidad profesional se revaloriza: el valor se desplaza de producir el trabajo a garantizarlo."
 ---
 
 ![]({{ site.baseurl }}/assets/img/profesion-ia-1-cover.png)

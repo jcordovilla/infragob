@@ -7,6 +7,7 @@ date: 2023-10-01
 slug: operational-risk-ppps
 linkedin_url: "https://www.linkedin.com/pulse/ppp-operational-risk-age-climate-technosocial-complex-jose-cordovilla"
 excerpt: "Operational risk in infrastructure concessions is increasingly difficult to predict and manage in the age of climate change."
+topics: [ppp]
 ---
 
 > As we venture further into the 21st century, the complexities surrounding Public-Private Partnerships (PPPs) in infrastructure development are growing exponentially.

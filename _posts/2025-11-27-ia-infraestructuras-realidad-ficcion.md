@@ -6,6 +6,7 @@ date: 2025-11-27
 slug: ia-infraestructuras-realidad-ficcion
 linkedin_url: "https://www.linkedin.com/pulse/inteligencia-artificial-en-el-dise%C3%B1o-y-gesti%C3%B3n-de-las-jose-cordovilla-o7fdf/"
 excerpt: "Qué puede y qué no puede hacer la IA en el diseño y la gestión de infraestructuras. Conferencia en el Colegio de Ingenieros de Caminos."
+topics: [profesion]
 ---
 
 * * *

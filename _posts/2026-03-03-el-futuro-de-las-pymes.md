@@ -6,6 +6,7 @@ date: 2026-03-03
 slug: el-futuro-de-las-pymes
 linkedin_url: "https://www.linkedin.com/pulse/el-futuro-de-las-pymes-en-ingenier%C3%ADa-y-construcci%C3%B3n-jose-cordovilla-lkq6e/"
 excerpt: "La IA va a comprimir los márgenes del sector. Las pymes que no se adapten a los nuevos modelos de entrega desaparecerán."
+topics: [profesion, sector]
 ---
 
 ![]({{ site.baseurl }}/assets/img/sme-pymes-cover-vortex-v3.png)

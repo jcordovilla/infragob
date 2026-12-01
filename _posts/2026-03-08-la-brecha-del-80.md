@@ -6,6 +6,7 @@ date: 2026-03-08
 slug: la-brecha-del-80
 linkedin_url: "https://www.linkedin.com/pulse/la-brecha-del-80-jose-cordovilla-tmkue/"
 excerpt: "La IA puede automatizar el 80% de las tareas rutinarias de un ingeniero. El 20% restante es donde reside el verdadero valor profesional."
+topics: [profesion]
 ---
 
 ![]({{ site.baseurl }}/assets/img/brecha-80-cover.png)

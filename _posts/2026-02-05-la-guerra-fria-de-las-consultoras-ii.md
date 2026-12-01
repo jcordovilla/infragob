@@ -6,6 +6,7 @@ date: 2026-02-05
 slug: la-guerra-fria-de-las-consultoras-ii
 linkedin_url: "https://www.linkedin.com/pulse/la-guerra-fr%C3%ADa-de-las-consultoras-ii-jose-cordovilla-3mhue"
 excerpt: "Segunda parte del análisis sobre la concentración del sector de consultoría de ingeniería y las dinámicas de adquisición."
+topics: [sector]
 ---
 
 ![]({{ site.baseurl }}/assets/img/guerra-fria-consultoras-cover.jpg)

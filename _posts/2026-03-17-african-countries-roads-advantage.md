@@ -7,6 +7,7 @@ date: 2026-03-17
 slug: african-countries-roads-advantage
 linkedin_url: "https://www.linkedin.com/pulse/african-countries-have-advantage-future-roads-should-use-cordovilla-cbpxe/"
 excerpt: "35 African countries have dedicated Road Funds. Most developed countries don't. The problem is governance, not money."
+topics: [gestion]
 ---
 
 > *Post-conference reflection from Transforming Transportation 2026 (World Bank, Washington DC, March 9–12)*

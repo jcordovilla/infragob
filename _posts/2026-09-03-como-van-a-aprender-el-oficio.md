@@ -8,6 +8,8 @@ linkedin_url: "https://www.linkedin.com/pulse/c%C3%B3mo-van-aprender-el-oficio-l
 series: ingenieros-era-ia
 series_part: 2
 excerpt: "Los ingenieros que en 2040 tendrán que decidir si un diseño es seguro están empezando hoy a trabajar. La productividad de hoy puede estar consumiendo el capital humano de mañana."
+topics: [profesion]
+summary: "Los ingenieros en la era de la IA, parte 2. La productividad de hoy puede estar consumiendo el capital humano de mañana."
 ---
 
 ![]({{ site.baseurl }}/assets/img/profesion-ia-2-cover.png)

@@ -5,6 +5,8 @@ title: "El curso que me habría ahorrado un año de prueba y error"
 date: 2026-07-13
 slug: curso-ia-generativa-profesionales
 excerpt: "He publicado un curso gratuito y en abierto sobre IA generativa para profesionales. Abierto, sin registro, y con los atascos contados, no solo los aciertos."
+topics: [profesion]
+summary: "He publicado un curso gratuito y en abierto sobre IA generativa para profesionales: siete módulos, desde entender los modelos hasta construir tu propio sistema. Sin necesidad de programar, y con los atascos contados, no solo los aciertos."
 ---
 
 En estos dos años he escrito varias veces sobre cómo la IA puede cambiar nuestra forma de trabajar, y sobre [la brecha]({{ site.baseurl }}/la-brecha-del-80/) entre lo que promete y lo que de verdad usamos. Diagnosticar esa brecha es la parte fácil. Cerrarla, menos. Llevo dos años trabajando intensamente en cerrar la mía, y he reunido buena parte de lo aprendido en un curso que publico hoy, gratuito y en abierto.

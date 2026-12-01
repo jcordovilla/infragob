@@ -5,6 +5,8 @@ title: "Financiar vs Costear"
 date: 2019-09-11
 slug: financiar-vs-costear
 excerpt: "Costear no es lo mismo que financiar. Entender la diferencia es esencial para garantizar la sostenibilidad de las infraestructuras."
+topics: [gestion, politica]
+summary: "Costear no es lo mismo que financiar. Entender la diferencia es esencial para la sostenibilidad de las infraestructuras."
 ---
 
 ![Fotografía: Christian Wiediger en Unsplash]({{ site.baseurl }}/assets/img/Financiar-vs-Costear-featured.jpg)

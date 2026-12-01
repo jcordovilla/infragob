@@ -5,6 +5,8 @@ title: "La paradoja de la transparencia"
 date: 2020-01-09
 slug: paradoja-de-la-transparencia
 excerpt: "La clave de una buena política de infraestructuras es la transparencia, porque la transparencia es la base de la gobernanza."
+topics: [politica]
+summary: "La clave de una buena política de infraestructuras es la transparencia. Sin embargo, la información relevante para el contribuyente no está disponible."
 ---
 
 ![La paradoja de la transparencia]({{ site.baseurl }}/assets/img/La-paradoja-transparencia-featured.jpg)

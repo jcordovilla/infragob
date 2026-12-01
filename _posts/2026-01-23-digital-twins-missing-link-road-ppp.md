@@ -7,6 +7,7 @@ date: 2026-01-23
 slug: digital-twins-missing-link-road-ppp
 linkedin_url: "https://www.linkedin.com/feed/update/urn:li:activity:7420455933354328064/"
 excerpt: "How digital twins can transform operational risk management in road PPPs, beyond static contractual instruments."
+topics: [gestion, ppp]
 ---
 
 ![]({{ site.baseurl }}/assets/img/digital-twins-road-ppp-header.png)
