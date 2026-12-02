@@ -3,7 +3,7 @@ layout: post
 image: /assets/og/ppp-crisis-4-financing.png
 lang: en
 title: "The PPP Crisis. Part Four: Financing"
-date: 2019-05-02
+date: 2019-10-28
 slug: ppp-crisis-4-financing
 linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-part-four-financing-jose-cordovilla"
 excerpt: "PPPs promise access to private capital. But capital isn't free, and the fiscal implications are often hidden."
@@ -29,7 +29,7 @@ An example of questionable diligence in the public management of operational ris
 
 On the other hand, the most expensive elements of infrastructure projects often have very long lifespans, some reaching over 50 years (for instance, large structures or road embankments). The accounting of these assets is done in practice using accelerated depreciation rates, resulting in much shorter depreciation periods than the actual physical deterioration, and allowing for a reduction of the corporate tax base. We should remember that the vehicle companies are often articulated through complex corporate arrangements and capital flows through subsidiaries in tax havens. These large financial operations are therefore susceptible to contributing to tax base erosion and profit shifting, a process that significantly weakens the ability to achieve a fundamental objective of PPPs: the creation of public value.
 
-![Factors that erode the PPP principle of additional financial resources](https://www.linkedin.com//:0)
+![Factors that erode the PPP principle of additional financial resources]({{ site.baseurl }}/assets/img/ppp-crisis-en-pillar1.png)
 
 _Figure above: Factors that erode the PPP principle of additional financial resources_
 

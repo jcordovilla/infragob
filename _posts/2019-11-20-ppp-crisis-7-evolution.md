@@ -3,7 +3,7 @@ layout: post
 image: /assets/og/ppp-crisis-7-evolution.png
 lang: en
 title: "The PPP Crisis. Final Chapter: Evolution"
-date: 2019-05-02
+date: 2019-11-20
 slug: ppp-crisis-7-evolution
 linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-final-chapter-evolution-jose-cordovilla"
 excerpt: "The PPP model needs to evolve. Here are the principles that should guide its transformation."

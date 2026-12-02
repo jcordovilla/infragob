@@ -30,7 +30,7 @@ Te invito a [visitar la web principal de los PGE 2021](https://www.sepg.pap.haci
 
 Uno esperaría encontrar, por aquello de que estamos en el año 2021, algún resumen informativo, explicado con palabras y gráficos entendibles por cualquier ciudadano de a pie, donde se pueda leer en qué consisten los PGE y para qué se emplean, como por ejemplo hace [este infográfico del gobierno de EEUU](https://www.usa.gov/budget#item-213709). O quizás alguna aplicación web donde explorar y visualizar gráficamente o descargar conjuntos de datos relevantes para el análisis, que es algo normal y corriente en el año 2021. Pero no.
 
-![No alt text provided for this image](https://www.linkedin.com//:0)
+![Ilustración de portada]({{ site.baseurl }}/assets/img/pge-2021-portada.jpg)
 
 En su lugar, la versión "digital" y supuestamente más informativa que publica el Estado es el [documento de presentación](https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/ProyectoPGE2021/Documents/LIBROAMARILLO2021.pdf) de los presupuestos, que tiene la friolera de 434 páginas, un resumen ejecutivo sin gráficos ni tablas resumen -valga la redundancia-, y donde hay que navegar hasta el Cuadro III.1.3 de la página 98 para encontrarse con la madre de todas las tablas: la que contiene la cifra mágica, **EL TOTAL: Los 550 mil millones de euros de dinero público que maneja el Estado**. Incluyendo la deuda, sí, porque el Estado se endeuda a cargo de la riqueza que los ciudadanos generaremos en el futuro. Digo esto porque en numerosas notas informativas y noticias las cifras que se mencionan curiosamente no incluyen la deuda, como si fuese poco relevante (en realidad es más bien al contrario, ver más abajo) o un concepto etéreo que no nos atañe.
 
@@ -44,7 +44,7 @@ Y aún si tienes tiempo y ganas de leer el documento de presentación, difícilm
 
 El resultado de mi odisea se resume en la gráfica de abajo y los puntos que la siguen. He omitido el desglose de cada partida por simplificación.
 
-![Presupuestos Generales del Estado 2021](https://www.linkedin.com//:0)
+![Presupuestos Generales del Estado 2021]({{ site.baseurl }}/assets/img/pge-2021-grafico.jpg)
 
 1.  Quinientos cincuenta mil millones de euros, un 47% del PIB, están en manos de la administración pública. Es decir, <u>el sector público maneja prácticamente la mitad de la riqueza del país</u>, y una parte muy importante es en forma de deuda.
 2.  <u>La mayor partida de ingresos públicos en España viene del endeudamiento</u>: nada menos que un 36%. Se trata principalmente de bonos que se emiten en los mercados de capital y compran inversores a cambio de pagos futuros. Por cierto, en esos pagos futuros se incluye la famosa prima de riesgo.

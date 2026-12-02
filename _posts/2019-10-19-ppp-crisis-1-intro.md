@@ -3,7 +3,7 @@ layout: post
 image: /assets/og/ppp-crisis-1-intro.png
 lang: en
 title: "The PPP Crisis. Part One: Intro"
-date: 2019-05-01
+date: 2019-10-19
 slug: ppp-crisis-1-intro
 linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-part-one-intro-jose-cordovilla"
 excerpt: "Infrastructure provision is a top priority for any responsible government. But the current PPP model is in crisis."
@@ -21,7 +21,7 @@ In this context, one of the issues that generates more expectations, debate and 
 
 The speed and complexity of the social change that we are experiencing and the increasing indebtedness of governments push them towards "simplistic" models of development and management like the conventional PPP model which, despite its formal sophistication, is rigid in essence. The political decision stems from the belief that there is a direct and automatic connection between causes -setting up the legal framework, obtaining financing, signing contracts, provision of human and material resources- and effects -conclusion of the works, effective provision of the service, economic growth, etc.
 
-![No alt text provided for this image](https://www.linkedin.com//:0)
+![Málaga Metro through Bulevar Louis Pasteur]({{ site.baseurl }}/assets/img/Metro-Malaga.jpg)
 
 _Picture above: Málaga Metro through Bulevar Louis Pasteur, Spain._ [_Wikimedia (2014)_](https://commons.wikimedia.org/wiki/File:Metro_M%C3%A1laga_Cerca_Estaci%C3%B3n_Universidad.jpg)
 

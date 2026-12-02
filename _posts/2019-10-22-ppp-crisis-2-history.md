@@ -3,7 +3,7 @@ layout: post
 image: /assets/og/ppp-crisis-2-history.png
 lang: en
 title: "The PPP Crisis. Part Two: History"
-date: 2019-05-01
+date: 2019-10-22
 slug: ppp-crisis-2-history
 linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-part-two-history-jose-cordovilla"
 excerpt: "A brief history of public-private partnerships in infrastructure, from Roman roads to modern concessions."
@@ -19,7 +19,7 @@ However, to better understand the fundamentals behind the current debates and co
 
 As a matter of fact, private participation in infrastructure provision has frequently preceded the public sector. From the mid-nineteenth century to the Second World War, many of the great new transport infrastructure (mainly railways) and electricity generation and transport in Europe and the United States were financed, built, operated and owned by private companies. As the service became universal, the monopolistic nature of infrastructure assets and the potential downsides to the users gradually revealed: monopolies can -and often do- abuse their market power. This was one of the determining factors - although not the only one - that led to the global wave of nationalizations after the Second World War and until the 1970s.
 
-![Historical evolution of infrastructure provision models](https://www.linkedin.com//:0)
+![Historical evolution of infrastructure provision models]({{ site.baseurl }}/assets/img/ppp-crisis-en-history.png)
 
 _Diagram above: Historical evolution of infrastructure provision models. Own elaboration inspired on_ [_Regulating Infrastructure. José A. Gómez Ibáñez. Harvard University Press (2003)._](https://www.hup.harvard.edu/catalog.php?isbn=9780674022386)
 
@@ -31,7 +31,7 @@ The global financial and fiscal crisis that began in 1997 in Asia and later exte
 
 > Between 1997 and 1999, private investment in infrastructure fell almost 40%. In fact, the investment level of 1997 would not be reached again until eleven years later.
 
-![Evolution of infrastructure PPPs.](https://www.linkedin.com//:0)
+![Evolution of infrastructure PPPs]({{ site.baseurl }}/assets/img/ppp-crisis-en-evolution.png)
 
 _Figure above: Evolution of infrastructure PPPs. Source: Own elaboration with_ [_data from the World Bank_](https://ppi.worldbank.org/en/ppi)
 
@@ -39,7 +39,7 @@ In the first decade of the 21st century, processes of economic reform took place
 
 Concessional loans or grants to emerging countries have come along the promotion of PPPs, including legal and institutional reforms that facilitate the implementation of this procurement model. The multilateral banks and other institutions such as the OECD are, in fact, the institutions that have most actively promoted the current PPP model. The confluence of an economic boom and the promotion of PPPs between 2002 and 2012 helped private investment in infrastructure grow by ten times, as shown in the graphs below, with a particular marked growth in Latin America and South Asia.
 
-![No alt text provided for this image](https://www.linkedin.com//:0)
+![Evolution of infrastructure PPPs by region]({{ site.baseurl }}/assets/img/ppp-crisis-en-regions.png)
 
 _Figure above: Evolution of infrastructure PPPs by region. Source: Own elaboration with_ [_data from the World Bank_](https://ppi.worldbank.org/en/ppi)
 
@@ -53,7 +53,7 @@ However, these processes alone do not explain the investment debacle in PPPs tha
 
 > Global GDP has increased by approximately 30% since 2012 and government investment in infrastructure has remained at around 2% of GDP per annum, while the proportion of it that goes to PPP investment **has plummeted from 8% to less than 1%**.
 
-![Investment in total infrastructure and proportion that goes into PPPs](https://www.linkedin.com//:0)
+![Investment in total infrastructure and proportion that goes into PPPs]({{ site.baseurl }}/assets/img/ppp-crisis-en-gdp.png)
 
 _Figure above: Investment in total infrastructure and proportion of PPPs. Own elaboration with data from the_ [_World Bank_](https://ppi.worldbank.org/)_,_ [_IMF_](https://www.imf.org/external/datamapper/) _and_ [_Global Infrastructure Hub_](https://outlook.gihub.org/)
 
@@ -61,7 +61,7 @@ In the meantime, the capacity and technical resources available to governments a
 
 Although commercial banks have reduced their participation in PPP financing since 2008, private capital for infrastructure investment has increased threefold, mainly through the so-called "institutional investors" that include pension funds, sovereign funds, endowments, private investment funds and insurance firms. In 2018, no less than 85 billion dollars [were raised by specific private investment funds for infrastructure](https://www.ft.com/content/933a657f-6421-30a5-bbd2-14c107a44700), an amount equivalent to all the public and private joint investment in PPPs during 2017. It should be clarified that these sources of capital normally shy away from new construction projects, looking for already built infrastructure that has a proven track record of demand and performance.
 
-![Capital raised for private infrastructure funds vs. actual investment in PPPs.](https://www.linkedin.com//:0)
+![Capital raised for private infrastructure funds vs. actual investment in PPPs]({{ site.baseurl }}/assets/img/ppp-crisis-en-funds.png)
 
 _Figure above: Capital raised for private infrastructure funds vs. actual investment in PPPs. Source: Own elaboration with data from the_ [_World Bank_](https://ppi.worldbank.org/)_,_ [_IMF_](https://www.imf.org/external/datamapper/) _and_ [_Global Infrastructure Hub_](https://outlook.gihub.org/)
 

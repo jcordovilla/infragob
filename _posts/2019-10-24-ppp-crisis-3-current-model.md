@@ -3,7 +3,7 @@ layout: post
 image: /assets/og/ppp-crisis-3-current-model.png
 lang: en
 title: "The PPP Crisis. Part Three: The Current Model"
-date: 2019-05-02
+date: 2019-10-24
 slug: ppp-crisis-3-current-model
 linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-part-three-current-model-jose-cordovilla"
 excerpt: "The conventional PPP model rests on three pillars. All three are eroding."
@@ -21,7 +21,7 @@ The benefits touted by the defenders of the traditional PPP model are many, but 
 2.  Creation of short and medium-term public value through an optimal allocation of risks between the parties;
 3.  Creation of long-term public value through the consolidation of dynamics of collaboration with the private sector that increase the capacity of public sector managers, the exchange of knowledge, the economic activity and ultimately the social welfare of the beneficiaries.
 
-![The three pillars of the PPP model](https://www.linkedin.com//:0)
+![The three pillars of the PPP model]({{ site.baseurl }}/assets/img/ppp-crisis-en-three-pillars.png)
 
 _Figure above: The three pillars of the PPP model_
 
@@ -43,7 +43,7 @@ This is because of the dysfunctionality of the traditional PPP model, which dire
 
 At the center of this dysfunctionality is the complexity of the system where the infrastructures dwell: an increasingly numerous, more interdependent, more dynamic, less linear, less hierarchical, more demanding and more unpredictable system. Citizens demand more and better infrastructure solutions for problems that arise from this very complexity, which in the case of cities is exacerbated. What is more, whether the demands are reasonable or not often becomes an irrelevant question.
 
-![No alt text provided for this image](https://www.linkedin.com//:0)
+![Theory and reality of PPPs]({{ site.baseurl }}/assets/img/ppp-crisis-en-theory-reality.png)
 
 _Figure above: Theory and reality of PPPs. Reality holds many interdependencies_
 

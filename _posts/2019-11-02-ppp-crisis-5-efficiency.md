@@ -3,7 +3,7 @@ layout: post
 image: /assets/og/ppp-crisis-5-efficiency.png
 lang: en
 title: "The PPP Crisis. Part Five: Efficiency"
-date: 2019-05-02
+date: 2019-11-02
 slug: ppp-crisis-5-efficiency
 linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-part-five-efficiency-jose-cordovilla"
 excerpt: "The efficiency argument for PPPs is more nuanced than the theory suggests."
@@ -29,7 +29,7 @@ The transaction costs -the costs incurred in the planning, procurement and finan
 
 To overcome this problem, governments often resort to the aggregation of projects in large packages (we call this "bundling") to make the contracts more appealing to the market. The problem with this approach is: the social and economic value of an infrastructure project comes from the quantity and quality of the public service it provides, not from its size.
 
-![No alt text provided for this image](https://www.linkedin.com//:0)
+![Factors that erode the principle of efficiency gains from private participation]({{ site.baseurl }}/assets/img/ppp-crisis-en-pillar2.png)
 
 _Figure above: Factors that erode the principle of efficiency gains from private participation_
 

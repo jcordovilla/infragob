@@ -28,7 +28,7 @@ Un sector en transformación
 
 Los datos de compra pública de los últimos años son claros: mientras que la contratación de servicios "tradicionales" de ingeniería y consultoría se mantiene relativamente estable, los servicios relacionados con información y tecnología han experimentado un crecimiento muy sustancial. La transformación digital del sector no es una promesa futura: es una realidad presente que está reconfigurando las capacidades que el mercado demanda.
 
-![Contenido del artículo](https://media.licdn.com/dms/image/v2/D4D12AQFC6pz0m1kuyg/article-inline_image-shrink_1000_1488/B4DZq78.fdKEAQ-/0/1764089916141?e=1766016000&v=beta&t=ymv5tLePzHP9ox6sTb-EkK68WyxuoWCNl-dHYT_RvaA)
+![Compra pública de servicios digitales en España (AGE)]({{ site.baseurl }}/assets/img/ia-realidad-ficcion-contratacion.png)
 
 Compra pública de servicios digitales en España (AGE), en millones de euros. Dato 2025 a cierre de junio.
 
@@ -41,7 +41,7 @@ El discurso inaugural del evento fue a cargo de D. **Juan Pedro Fernández Palom
 
 Este último punto merece especial atención: donde antes se utilizaban encuestas que representaban apenas el 1% de la población y requerían grandes inversiones, ahora se dispone de información continua y objetiva de todos los flujos de movilidad en España, actualizados por horas y a nivel de distrito censal. La diferencia entre planificar con muestras esporádicas y hacerlo con datos continuos y completos no es incremental—es transformadora.
 
-![Contenido del artículo](https://media.licdn.com/dms/image/v2/D4D12AQGzlAM2NB5agA/article-inline_image-shrink_1000_1488/B4DZq9Zm7IKIAQ-/0/1764114214649?e=1766016000&v=beta&t=nrENuK5Qu8BqfrrM8-KC2mCfG9tXQAaXg_0lYv6hZyU)
+![Discurso de apertura del Director General de Carreteras]({{ site.baseurl }}/assets/img/ia-realidad-ficcion-apertura.jpg)
 
 Discurso de apertura del Director General de Carreteras, Juan Pedro Fernández Palomino
 
@@ -89,7 +89,7 @@ El debate avanzó hacia una cuestión clave: quién paga, gestiona y protege el 
 
 Carme elevó la conversación a un plano jurídico e institucional. Habló de la necesidad de proteger el conocimiento digital de las empresas igual que se protegen hoy patentes o modelos industriales. Y alertó de la importancia crítica de garantizar transparencia en los modelos utilizados para tomar decisiones en infraestructuras críticas: cómo se entrenan, qué datos usan, qué riesgos heredan.
 
-![Pane de debate sobre oportunidades y retos de la IA para el sector de las infraestructuras](https://media.licdn.com/dms/image/v2/D4D12AQHRAN_LV72TNQ/article-inline_image-shrink_1000_1488/B4DZq9aqZoHsAQ-/0/1764114479683?e=1766016000&v=beta&t=yXVG8Dy6RzhmGS5oznwYs8FfPMCYo3oa1BAQHq-_68k)
+![Panel de debate sobre oportunidades y retos de la IA para el sector de las infraestructuras]({{ site.baseurl }}/assets/img/ia-realidad-ficcion-panel.jpg)
 
 Pane de debate sobre oportunidades y retos de la IA para el sector de las infraestructuras
 
@@ -145,7 +145,7 @@ Está claro que la IA no resolverá por sí sola los problemas del sector, pero 
 
 Gracias a Carlos, Carme y Julián por vuestras valiosas aportaciones al debate. A Julio Gómez-Pomar y su equipo por acogernos en IE University, al Director General de Carreteras y nuestro presidente Pablo Bueno por sus palabras de apertura y clausura. Un agradecimiento especial a [Iñigo de la Serna](https://www.linkedin.com/in/i%C3%B1igo-de-la-serna?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAACjEs_gBLO3Uzzu_vfNrk3w6CNJmVT00WZU), [Rafael Morán Soto](https://www.linkedin.com/in/ACoAABU0WFQBoW_RoWivxGMet6ZlERv4dibUjIw?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAABU0WFQBoW_RoWivxGMet6ZlERv4dibUjIw), [Lindsay Nixon](https://www.linkedin.com/in/lindsay-nixon?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAABHLCwBSCoF8Bf-dnOD7pcwyAUs_ValefA) y Paloma Bueno por su apoyo en la preparación del evento.
 
-![Contenido del artículo](https://media.licdn.com/dms/image/v2/D4D12AQFAcAklvr_V8Q/article-inline_image-shrink_1000_1488/B4DZq9bZn2HwAQ-/0/1764114678076?e=1766016000&v=beta&t=rQejNmCnf0ZewssuSto_xXXUaewoHwjdE2hp3zoemmI)
+![Foto de familia en la conclusión de la jornada]({{ site.baseurl }}/assets/img/ia-realidad-ficcion-familia.jpg)
 
 Foto de familia en la conclusión de la jornada
 

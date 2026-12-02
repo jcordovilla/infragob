@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: en
 image: /assets/og/condicionantes-tecnicos-ppps-espana.png
 title: "Condicionantes técnicos, viabilidad y bancabilidad de los PPPs de carreteras en España"
 date: 2018-05-29
@@ -20,7 +21,7 @@ This [IPFA](http://www.ipfa.org/) event organised and hosted by [Solvere Infraes
 
 The venue was at full capacity and counted in approximately 70 professionals who represented broadly the road concessions sector, including the Government, construction companies, road operators, banks, insurers, rating agencies, investment funds and consulting firms.
 
-![](https://www.linkedin.com//:0)
+![Attendees at the session on road PPPs in Spain, 2018]({{ site.baseurl }}/assets/img/ppp-carreteras-2018-sala.jpg)
 
 The starting point was: Road PPPs must have technical and financial sustainability, but also - and no less important - generate long-term value and reinforce the legitimacy of such an infrastructure provision mechanism. This implies a significant change in the culture of the sector, towards greater collaboration and adaptability, innovating in how we work and how we take risks jointly, with greater transparency and boldness in the business approaches.
 
@@ -35,7 +36,7 @@ The session had the following speakers:
 -   Nadia Franco, O&M Manager, [Acciona Concesiones](http://www.acciona-concesiones.com/)
 -   Juan Ruiz de Velasco, CFO, [COPASA Concesiones](https://media.copasagroup.com/Pages/lineas/Concesiones/Concesiones.aspx)
 
-![](https://www.linkedin.com//:0)
+![Panel of the session]({{ site.baseurl }}/assets/img/ppp-carreteras-2018-panel-1.jpg)
 
 Jose Cordovilla, Managing Partner of [Solvere Infraestructuras](http://www.solvereglobal.com/) acted as moderator. In the first part, SEITT gave an overview of the new PIC and the future tenders for Radiales. SEITT and Société Générale shared their points of view and experiences on different aspects of road PPPs in Spain that were brought to the discussion. In the second part, Acciona and COPASA joined the panel and the debate was opened (as well as the possibility of asking questions) to the rest of the attendees.
 
@@ -60,7 +61,7 @@ The Government will establish the contract duration based on the return of inves
 
 #### **_<u>Main Risks</u>_**
 
-![](https://www.linkedin.com//:0)
+![Poll 1: main risks in road PPPs]({{ site.baseurl }}/assets/img/ppp-carreteras-2018-encuesta-riesgos.png)
 
 An interactive poll used during the event revealed that the main risks for the private sector are the cost / timeframes for land acquisition and demand risk, followed by technological disruption and construction risk. The availability risk and the possible shortage of capable professionals in the sector are considered marginal.
 
@@ -72,7 +73,7 @@ In the PIC it seems the proposal will be that the State assume the excess costs 
 
 The PIC contract documents will include 15 performance indicators. Given the past experience with availability indicators (complexity in actual management, especially in terms of response times), the structure of indicators has been simplified with respect to previous projects (28 in the case of Benavente-Zamora, 2012) and the General Directorate of Roads will be in charge of monitoring these.
 
-![](https://www.linkedin.com//:0)
+![Panel discussion]({{ site.baseurl }}/assets/img/ppp-carreteras-2018-panel-2.jpg)
 
 The availability payment for PIC projects will include a deduction in case the demand is lower than expected. The legal services of the Government have determined that, in order to consider the contract as ‘concesión de obras’ -based on the new Law on Public Sector Contracts of 2017- there must be demand risk in addition to availability on the private side, since it is interpreted that the availability - as defined by the existing indicators - does not constitute full transfer of supply risk.
 
@@ -86,7 +87,7 @@ The feasibility studies of the PIC do not incorporate the possible impact of tec
 
 The Radiales contracts and the PIC will only consider the possibility of re-equilibrium due to technological changes in cases where the obligation of new investments or incurring higher costs come from decisions by the contracting administration (i.e. the Ministry of Fomento). This would be the case of updates required as a result of new tunnels safety regulations, but would not apply to new requirements imposed by the Ministry of Industry, for example.
 
-![](https://www.linkedin.com//:0)
+![Poll 2: technologies with the greatest disruptive potential]({{ site.baseurl }}/assets/img/ppp-carreteras-2018-encuesta-tecnologias.png)
 
 The concessionaire companies are considering innovations such as the monitored highway toward the upcoming tenders, but the experience of innovative initiatives in the past has not been satisfactory and the private sector understands that it has to arise at the request of the Administration.
 
@@ -96,7 +97,7 @@ The event attendees considered that autonomous vehicles, artificial intelligence
 
 It became obvious the concern of the sector about the social opposition to private participation in infrastructure management, wrongly named "privatisation". The session saw an interesting discussion about how to strengthen the legitimacy of this public service provision mechanism.
 
-![](https://www.linkedin.com//:0)
+![Poll 3: what would improve road PPPs]({{ site.baseurl }}/assets/img/ppp-carreteras-2018-encuesta-mejoras.png)
 
 It was highlighted the need for greater efforts in transparency, making more information publicly available on the real figures of roads with private operation, so that the public perceives in a clear way that infrastructures are costly to maintain and operate, and that private participation can bring benefits to the quality of the service.
 

@@ -71,7 +71,7 @@ As governments face **decreasing fuel tax revenues**, road user charging (RUC) i
 -   **Risks of Transition**: As governments explore the generalization of RUC, they face a risk of political resistance. Additionally, if concessions end without proper renewal plans, there may be a decline in the quality of road maintenance.
     
 
-![](https://media.licdn.com/dms/image/v2/D4D12AQEUYQBycrNMfw/article-inline_image-shrink_1000_1488/article-inline_image-shrink_1000_1488/0/1727030109227?e=1732752000&v=beta&t=8p6fCZ6pHmxby_-M_RRO-pmuDUWFNHjjFNe8Lx3-7Dc)
+![Variable message sign on a snow-covered motorway]({{ site.baseurl }}/assets/img/tolling-summit-2024.jpg)
 
 The AP6 toll road in Madrid, operated by Abertis. The concession contrat is due to expire in 2029. Photo by Xemendura on Wikicommons
 

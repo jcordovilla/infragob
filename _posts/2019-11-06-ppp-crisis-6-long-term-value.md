@@ -3,7 +3,7 @@ layout: post
 image: /assets/og/ppp-crisis-6-long-term-value.png
 lang: en
 title: "The PPP Crisis. Part Six: Long-term Value Creation"
-date: 2019-05-02
+date: 2019-11-06
 slug: ppp-crisis-6-long-term-value
 linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-part-six-long-term-value-creation-jose-cordovilla"
 excerpt: "Long-term value creation is the ultimate test of any infrastructure delivery model."
@@ -31,7 +31,7 @@ In Ireland, for example, after the outbreak of the financial crisis of 2008 and 
 
 PPPs are complex ventures that require a high degree of training and specialisation by all partners involved. The retention of talent capable of managing these ventures is an essential ingredient for long-term success. Instead of focusing solely on building the enormous formal structures required in a PPP, the public partner should first design and implement a strategic program for human and material resources to underpin the infrastructure plan and support the recruitment, training and retention of skilled and committed professionals. A capable public sector is a necessary condition for a successful PPP.
 
-![No alt text provided for this image](https://media.licdn.com/dms/image/v2/C4D12AQEvlwSzoTk_gQ/article-inline_image-shrink_1500_2232/article-inline_image-shrink_1500_2232/0/1572980890288?e=1732752000&v=beta&t=fa4NK4MmM8vfdXzWRkIspa9KqbSJQXi_02PU7MX3cH4)
+![Factors that erode the goal of long-term benefit creation]({{ site.baseurl }}/assets/img/ppp-crisis-en-pillar3.png)
 
 _Figure above: Factors that erode the goal of long-term benefit creation_
 
