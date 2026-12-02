@@ -7,6 +7,10 @@ slug: ppps-en-crisis-1
 excerpt: "La provisión de infraestructuras es una tarea de primer orden para cualquier administración pública responsable del desarrollo y el bienestar de un territorio."
 series: "PPPs en Crisis"
 series_part: 1
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 ![Convoy del Metro de Málaga en el Bulevar Louis Pasteur. Miwipedia (2014)]({{ site.baseurl }}/assets/img/Metro-Malaga.jpg)
 *Convoy del Metro de Málaga en el Bulevar Louis Pasteur. Miwipedia (2014)*

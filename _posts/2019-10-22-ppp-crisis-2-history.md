@@ -9,6 +9,10 @@ linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-part-two-history-jose-c
 excerpt: "A brief history of public-private partnerships in infrastructure, from Roman roads to modern concessions."
 series: "PPP Crisis"
 series_part: 2
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 
 ### ASCENT AND DEBACLE OF A PUBLIC PROCUREMENT MODEL

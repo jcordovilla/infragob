@@ -7,6 +7,10 @@ slug: ppps-en-crisis-3
 excerpt: "El modelo convencional de PPP es el resultado de la evolución de las políticas de infraestructuras y desarrollo de determinados países."
 series: "PPPs en Crisis"
 series_part: 3
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 ![Interior del nuevo Aeropuerto de Bogotá en 2013. Felipe Restrepo Acosta]({{ site.baseurl }}/assets/img/Aeropuerto-Bogota.jpg)
 *Interior del nuevo Aeropuerto de Bogotá en 2013. Felipe Restrepo Acosta*

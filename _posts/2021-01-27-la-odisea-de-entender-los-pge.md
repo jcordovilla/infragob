@@ -7,6 +7,9 @@ slug: la-odisea-de-entender-los-pge
 linkedin_url: "https://www.linkedin.com/pulse/la-odisea-de-entender-los-pge-jose-cordovilla"
 excerpt: "Intento fallido de entender los Presupuestos Generales del Estado como ciudadano. Spoiler: la información pública es casi impenetrable."
 topics: [politica]
+doi: "10.5281/zenodo.24721284"
+doi_title: "La odisea de entender los PGE"
+doi_year: 2021
 ---
 
 Cada año, desde hace un tiempo, paso por el mismo trance: Se empieza a hablar de los Presupuestos Generales del Estado (PGE) en los medios de comunicación y despierta en mí de repente ese espíritu de ciudadano involucrado, de contribuyente exigente que quiere conocer cómo y en qué se utiliza el dinero de todos en este país.

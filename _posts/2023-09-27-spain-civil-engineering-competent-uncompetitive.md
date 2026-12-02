@@ -8,6 +8,9 @@ slug: spain-civil-engineering-competent-uncompetitive
 linkedin_url: "https://www.linkedin.com/pulse/spains-civil-engineering-sector-competent-jose-cordovilla"
 excerpt: "Spain's civil engineering sector is technically competent but structurally uncompetitive in the international market."
 topics: [sector]
+doi: "10.5281/zenodo.24721286"
+doi_title: "Spain's civil engineering sector: Competent but uncompetitive"
+doi_year: 2023
 ---
 
 > Today I was reading a post by my colleague Juan Carlos Bravo Recio, whom I regularly follow. It was about the annual report published by Spain's Independent Office for Regulation and Supervision of Public Procurement (Oirescon) and the striking facts and figures about direct contracting of engineering services to State-Owned Enterprises (SOEs).

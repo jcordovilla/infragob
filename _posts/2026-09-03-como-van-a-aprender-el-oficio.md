@@ -10,6 +10,9 @@ series_part: 2
 excerpt: "Los ingenieros que en 2040 tendrán que decidir si un diseño es seguro están empezando hoy a trabajar. La productividad de hoy puede estar consumiendo el capital humano de mañana."
 topics: [profesion]
 summary: "Los ingenieros en la era de la IA, parte 2. La productividad de hoy puede estar consumiendo el capital humano de mañana."
+doi: "10.5281/zenodo.24721314"
+doi_title: "¿Cómo van a aprender el oficio los nuevos ingenieros?"
+doi_year: 2026
 ---
 
 ![]({{ site.baseurl }}/assets/img/profesion-ia-2-cover.png)

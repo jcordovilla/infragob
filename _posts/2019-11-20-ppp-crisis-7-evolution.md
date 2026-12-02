@@ -9,6 +9,10 @@ linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-final-chapter-evolution
 excerpt: "The PPP model needs to evolve. Here are the principles that should guide its transformation."
 series: "PPP Crisis"
 series_part: 7
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 
 ### RECAPITULATION AND REFLECTIONS ON A BETTER GOVERNANCE OF INFRASTRUCTURE PPPs.

@@ -9,6 +9,10 @@ linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-part-one-intro-jose-cor
 excerpt: "Infrastructure provision is a top priority for any responsible government. But the current PPP model is in crisis."
 series: "PPP Crisis"
 series_part: 1
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 
 ### INTRODUCTION TO AN INFRASTRUCTURE DEVELOPMENT MODEL THAT FAILS TO MEET EXPECTATIONS

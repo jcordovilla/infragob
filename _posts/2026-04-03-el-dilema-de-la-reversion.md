@@ -8,6 +8,9 @@ linkedin_url: "https://www.linkedin.com/pulse/el-dilema-de-la-reversi%C3%B3n-jos
 excerpt: "Cuando una concesión entra en su fase final, la Administración se enfrenta a una decisión que revela su filosofía de gestión: ¿Revertir, rescatar o re-concesionar? Lamentablemente, esta decisión acaba siendo fundamentalmente política, no técnica."
 topics: [politica, ppp]
 summary: "Cuando una concesión entra en su fase final, la Administración se enfrenta a una decisión que revela su filosofía de gestión. En 2026, más de 1.000 km de autopistas españolas vuelven a gestión pública sin análisis objetivo alguno."
+doi: "10.5281/zenodo.24721308"
+doi_title: "El dilema de la reversión"
+doi_year: 2026
 ---
 
 ![¿Decisiones salomónicas para concesiones de infraestructuras?]({{ site.baseurl }}/assets/img/reversion-portada-dilema-bw.png)

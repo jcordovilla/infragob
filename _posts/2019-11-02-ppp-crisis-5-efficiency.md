@@ -9,6 +9,10 @@ linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-part-five-efficiency-jo
 excerpt: "The efficiency argument for PPPs is more nuanced than the theory suggests."
 series: "PPP Crisis"
 series_part: 5
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 
 ### THE SECOND PILLAR OF PPPs: EFFICIENCY GAINS

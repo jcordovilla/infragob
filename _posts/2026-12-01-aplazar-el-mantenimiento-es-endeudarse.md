@@ -8,6 +8,9 @@ linkedin_url: "https://www.linkedin.com/pulse/aplazar-el-mantenimiento-de-las-in
 excerpt: "Conservar en buen estado lo que ya tenemos ha de ir por defecto antes que la obra nueva. Llevar el dato hasta la decisión es responsabilidad nuestra."
 topics: [gestion, profesion]
 summary: "Conservar en buen estado lo que ya tenemos ha de ir por defecto antes que la obra nueva. Llevar el dato hasta la decisión es responsabilidad nuestra. Intervención en la quinta cumbre bilateral ICE-CICCP."
+doi: "10.5281/zenodo.24721316"
+doi_title: "Aplazar el mantenimiento de las infraestructuras es endeudarse"
+doi_year: 2026
 ---
 
 El pasado 27 de noviembre tuvo lugar la quinta cumbre bilateral entre la [Institution of Civil Engineers (ICE)](https://uk.linkedin.com/company/institution-of-civil-engineers) británica y el [Colegio de Ingenieros de Caminos, Canales y Puertos](https://es.linkedin.com/company/colegio-de-ingenieros-de-camios-canales-y-puertos), celebrada en la sede del Colegio en Madrid bajo el lema "Engineering for a Sustainable and Resilient Future".

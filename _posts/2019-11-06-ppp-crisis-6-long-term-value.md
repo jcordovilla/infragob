@@ -9,6 +9,10 @@ linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-part-six-long-term-valu
 excerpt: "Long-term value creation is the ultimate test of any infrastructure delivery model."
 series: "PPP Crisis"
 series_part: 6
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 
 ### THE THIRD PILLAR OF PPPs: COLLABORATION, KNOWLEDGE SHARING AND LONG-TERM BENEFITS.

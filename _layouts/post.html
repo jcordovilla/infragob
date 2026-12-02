@@ -21,6 +21,11 @@ layout: default
   {{ content }}
   </div>
 
+  {% if page.doi %}
+  {% if page.lang == "en" %}{% if page.doi_series %}{% assign cite_label = "How to cite the complete series" %}{% else %}{% assign cite_label = "How to cite" %}{% endif %}{% else %}{% if page.doi_series %}{% assign cite_label = "Cómo citar la serie completa" %}{% else %}{% assign cite_label = "Cómo citar" %}{% endif %}{% endif %}
+  <p class="cite"><strong>{{ cite_label }}:</strong> Cordovilla, J. ({{ page.doi_year }}). {% assign last = page.doi_title | slice: -1 %}<em>{{ page.doi_title }}</em>{% unless last == "?" or last == "!" %}.{% endunless %} Zenodo. <a href="https://doi.org/{{ page.doi }}">https://doi.org/{{ page.doi }}</a></p>
+  {% endif %}
+
   <nav class="post-nav">
     {% if page.series %}
       {% assign series_posts = site.posts | where: "series", page.series | sort: "series_part" %}

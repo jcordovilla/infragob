@@ -7,6 +7,10 @@ slug: ppps-en-crisis-5
 excerpt: "El segundo pilar de las PPPs es la introducción de mayor eficiencia y fiabilidad en la construcción de la infraestructura y en la gestión del servicio."
 series: "PPPs en Crisis"
 series_part: 5
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 ![Penang, Malaysia: Cranes of Penang Harbour by CEphoto, Uwe Aranas (2014)]({{ site.baseurl }}/assets/img/Penang_Malaysia_Harbour-cranes-01.jpg)
 *Penang, Malaysia: Cranes of Penang Harbour by CEphoto, Uwe Aranas (2014)*

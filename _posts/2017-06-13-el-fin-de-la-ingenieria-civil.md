@@ -7,6 +7,9 @@ slug: el-fin-de-la-ingenieria-civil
 linkedin_url: "https://www.linkedin.com/pulse/el-fin-de-la-ingenier%C3%ADa-civil-jose-cordovilla/"
 excerpt: "Reflexión sobre el futuro de la profesión de ingeniero de caminos en un mundo que cambia más rápido que nuestras instituciones."
 topics: [profesion, sector]
+doi: "10.5281/zenodo.24721272"
+doi_title: "¿El fin de la ingeniería civil?"
+doi_year: 2017
 ---
 
 ### Introducción

@@ -7,6 +7,10 @@ slug: ppps-en-crisis-7
 excerpt: "En vista de la incapacidad del modelo convencional de PPPs de cumplir su cometido, podemos dibujar algunas cualidades y principios de gobernanza de un nuevo modelo."
 series: "PPPs en Crisis"
 series_part: 7
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 ![Puente del Gran Manglar, Cartagena, Colombia. José Cordovilla (2018)]({{ site.baseurl }}/assets/img/UF2_DER-022-Puente-Gran-Manglar.jpg)
 *Puente del Gran Manglar, Cartagena, Colombia. José Cordovilla (2018)*

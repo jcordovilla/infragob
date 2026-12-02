@@ -7,6 +7,10 @@ slug: ppps-en-crisis-2
 excerpt: "Se suele abordar la temática de la participación privada en infraestructuras desde la óptica pública, partiendo de la base de que estamos ante bienes públicos."
 series: "PPPs en Crisis"
 series_part: 2
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 ![M25 junction 12 intersection with M3. Ray Jones (2001)]({{ site.baseurl }}/assets/img/M25_junction_12_intersection_with_M3_-_Geograph_-_291771.jpg)
 *M25 junction 12 intersection with M3. Ray Jones (2001)*

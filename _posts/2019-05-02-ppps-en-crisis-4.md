@@ -7,6 +7,10 @@ slug: ppps-en-crisis-4
 excerpt: "El principal y más poderoso motivo por el que los gobiernos se interesan por el modelo PPP es la captación de mayores recursos financieros para financiar obras públicas."
 series: "PPPs en Crisis"
 series_part: 4
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 ![Carlsbad Desalination Plant. George J Janczyn (2016)]({{ site.baseurl }}/assets/img/Carlsbad-Desal-Plant-California.jpg)
 *Carlsbad Desalination Plant. George J Janczyn (2016)*

@@ -7,6 +7,9 @@ slug: el-plan-es-que-no-hay-plan
 excerpt: "Si te preguntas cuál es el plan de infraestructuras de España, la respuesta es que no hay plan. Explico por qué y qué necesita un buen plan."
 topics: [politica]
 summary: "Si te preguntas cuál es el plan de infraestructuras de España, la respuesta es que no hay plan."
+doi: "10.5281/zenodo.24721278"
+doi_title: "El plan es...que no hay Plan"
+doi_year: 2019
 ---
 
 ![Fotografía: Hans-Peter Gauster en Unsplash]({{ site.baseurl }}/assets/img/El-plan-no-hay-Plan-featured.jpg)

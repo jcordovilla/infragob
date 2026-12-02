@@ -9,6 +9,10 @@ linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-part-three-current-mode
 excerpt: "The conventional PPP model rests on three pillars. All three are eroding."
 series: "PPP Crisis"
 series_part: 3
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 
 ### A review of conventional PPPs and the 3 main reasons to choose them.

@@ -7,6 +7,10 @@ slug: ppps-en-crisis-6
 excerpt: "Hay un tercer argumento que frecuentemente queda en un lugar secundario en el debate, pero que tiene una relevancia mucho mayor en el resultado a largo plazo."
 series: "PPPs en Crisis"
 series_part: 6
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 ![Parking Centro Hospitalario Pamplona. José Cordovilla (2016)]({{ site.baseurl }}/assets/img/Parking-Centro-Hospitalario-Pamplona-1.jpg)
 *Parking Centro Hospitalario Pamplona. José Cordovilla (2016)*

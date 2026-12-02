@@ -9,6 +9,10 @@ linkedin_url: "https://www.linkedin.com/pulse/ppp-crisis-part-four-financing-jos
 excerpt: "PPPs promise access to private capital. But capital isn't free, and the fiscal implications are often hidden."
 series: "PPP Crisis"
 series_part: 4
+doi: "10.5281/zenodo.24721270"
+doi_title: "PPPs en Crisis / The PPP Crisis"
+doi_year: 2019
+doi_series: true
 ---
 
 ### THE FIRST PILLAR OF PPPs: ACCESS TO MORE FINANCING TO MAKE INFRASTRUCTURE POSSIBLE

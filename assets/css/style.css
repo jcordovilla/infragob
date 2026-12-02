@@ -226,6 +226,9 @@ article time {
 .also-on { font-size: 0.85rem; margin: 0.1rem 0 2.25rem; }
 .also-on a { color: var(--muted); }
 
+.cite { font-size: 0.85rem; color: var(--muted); margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+.cite a { color: var(--muted); word-break: break-all; }
+
 blockquote {
   margin: 2.25rem 0 2.25rem 1.5rem;
   font-family: var(--serif);

@@ -10,6 +10,9 @@ series_part: 1
 excerpt: "Un cliente que contrata a un ingeniero compra conocimiento y una garantía. La inteligencia artificial está transformando los dos, y en direcciones opuestas."
 topics: [profesion]
 summary: "Los ingenieros en la era de la IA, parte 1. La producción técnica se abarata y la responsabilidad profesional se revaloriza: el valor se desplaza de producir el trabajo a garantizarlo."
+doi: "10.5281/zenodo.24721312"
+doi_title: "¿Qué venderemos los ingenieros dentro de diez años?"
+doi_year: 2026
 ---
 
 ![]({{ site.baseurl }}/assets/img/profesion-ia-1-cover.png)

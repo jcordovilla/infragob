@@ -8,6 +8,9 @@ slug: fiscal-illusions-ppps
 linkedin_url: "https://www.linkedin.com/pulse/fiscal-illusions-public-private-partnerships-jose-cordovilla"
 excerpt: "How governments use PPPs to move commitments off the public balance sheet, creating a fiscal illusion that is eventually paid for."
 topics: [politica, ppp]
+doi: "10.5281/zenodo.24721290"
+doi_title: "Fiscal illusions in Public-Private Partnerships"
+doi_year: 2023
 ---
 
 Public-Private Partnerships (PPPs) have long been celebrated as a solution for infrastructure development challenges. However, as we navigate the intricate landscape of modern infrastructure, it's crucial to question the assumptions that fuel the expectations.

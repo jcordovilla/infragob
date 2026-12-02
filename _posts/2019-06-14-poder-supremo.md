@@ -7,6 +7,9 @@ slug: poder-supremo
 excerpt: "La primera concesión de carreteras de España aterriza en el Supremo tras desentenderse el Gobierno de un enmarañado convenio firmado en 2006."
 topics: [politica, ppp]
 summary: "Un pleito entre Abertis y el Estado que puede acabar costando 3.000 millones al contribuyente. Historia de un convenio opaco."
+doi: "10.5281/zenodo.24721274"
+doi_title: "El poder del Supremo"
+doi_year: 2019
 ---
 
 ![Tribunal Supremo de España. Fotografía: Kris Arnold (2014)]({{ site.baseurl }}/assets/img/El-poder-del-Supremo-Tribunal-Supremo.jpg)

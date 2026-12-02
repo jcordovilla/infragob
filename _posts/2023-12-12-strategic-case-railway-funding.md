@@ -8,6 +8,9 @@ slug: strategic-case-railway-funding
 linkedin_url: "https://www.linkedin.com/pulse/strategic-case-railway-infrastructure-funding-jose-cordovilla-wmllf"
 excerpt: "The strategic case for adequate railway maintenance funding, with the example of Spain's accumulated deficit."
 topics: [gestion, politica]
+doi: "10.5281/zenodo.24721294"
+doi_title: "The Strategic Case for Railway Infrastructure Funding"
+doi_year: 2023
 ---
 
 Reflecting on my recent presentation at the [Rail Live!](https://www.linkedin.com/company/rail-live-terrapinn/) industry forum in Madrid, I would like to share the key points I spoke about, that I believe are crucial for our industry, especially the strategic case for railway infrastructure projects and the securing of long-term funding sources.
